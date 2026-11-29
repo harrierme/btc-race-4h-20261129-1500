@@ -57,7 +57,7 @@ const CORE_COOLDOWN_BARS = 60; // bars to wait after a core exit before re-entry
 const CORE_PCT_BPS = 8000n; // core buy spends 80% of cash (room left for filler)
 
 // --- filler (guardrail layer) ---
-const FILLER_SIZE = 100_000_000n; // $100 per filler buy (the minimum notional)
+const FILLER_SIZE = 102_000_000n; // $102 per filler buy (min notional $100; +2% headroom so an 8 bps SL dip stays >= $100)
 const FILLER_MAX_OPEN = 300_000_000n; // cap on filler notional held at once ($300)
 const FILLER_TP_BPS = 12n; // take profit, bps above the filler average entry
 const FILLER_SL_BPS = 8n; // stop loss, bps below the filler average entry
